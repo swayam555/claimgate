@@ -50,6 +50,13 @@ def test_form_reader_fields():
     assert x.initialEstimate == 20500
 
 
+def test_location_from_a_city_line_with_commas():
+    ex = extract_form("PROPERTY LOSS NOTICE\n\nLOCATION OF LOSS\nSTREET: \nCITY, STATE, ZIP: Austin, TX\n")
+    assert ex.incident.location == "Austin, TX"
+    ex = extract_form("LOCATION OF LOSS\nSTREET: 12 Elm St\nCITY, STATE, ZIP: Austin, TX 78701\n")
+    assert ex.incident.location == "12 Elm St, Austin, TX 78701"
+
+
 def test_numbered_injured_layout():
     text = """AUTOMOBILE LOSS NOTICE
 POLICY NUMBER: P-1

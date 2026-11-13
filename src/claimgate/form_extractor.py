@@ -10,7 +10,7 @@ import re
 
 from .models import Asset, Extraction, Incident, Party, Policy, Role, parse_money
 
-_PAIR = re.compile(r"([A-Z][A-Z0-9 .'/()&-]{1,48}?)\s*:\s*(.*?)(?=\s{2,}[A-Z][A-Z0-9 .'/()&-]{1,48}?\s*:|$)")
+_PAIR = re.compile(r"([A-Z][A-Z0-9 .,'/()&-]{1,48}?)\s*:\s*(.*?)(?=\s{2,}[A-Z][A-Z0-9 .,'/()&-]{1,48}?\s*:|$)")  # keys like "CITY, STATE, ZIP"
 _HEADING = re.compile(r"^[A-Z][A-Z0-9 /&()'-]{2,60}$")
 _NULLISH = {"", "none", "n/a", "na", "nil", "-", "unknown", "not applicable", "same as insured"}
 _NARRATIVE_KEYS = {"DESCRIPTION OF LOSS", "DESCRIPTION OF ACCIDENT", "DESCRIPTION OF INCIDENT", "DESCRIPTION OF OCCURRENCE", "NARRATIVE", "LOSS DESCRIPTION"}
@@ -21,7 +21,7 @@ _NEGATION = re.compile(r"\b(no one|nobody|without|not|no injur\w*|unhurt|uninjur
 
 
 def _key(k: str) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"[.'()]", "", k.upper())).strip()
+    return re.sub(r"\s+", " ", re.sub(r"[.,'()]", "", k.upper())).strip()
 
 
 def _val(v: str | None) -> str | None:
