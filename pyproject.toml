@@ -1,0 +1,29 @@
+[project]
+name = "claimgate"
+version = "0.1.0"
+description = "FNOL claim intake: AI extraction, deterministic routing to fast-track, review, investigation or specialist queues"
+readme = "README.md"
+authors = [
+    { name = "Swayam", email = "swayambajpai333@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.162.5",
+    "httpx>=0.28.1",
+    "pydantic>=2.14.3",
+    "pypdf>=7.1.0",
+    "python-multipart>=0.0.33",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+claimgate = "claimgate:main"
+
+[build-system]
+requires = ["uv_build>=0.13.3,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

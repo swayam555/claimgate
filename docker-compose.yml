@@ -1,0 +1,12 @@
+services:
+  claimgate:
+    build: .
+    ports: ["8061:8061"]
+    environment:
+      CLAIMGATE_EXTRACTOR: ${CLAIMGATE_EXTRACTOR:-auto}
+      NVIDIA_API_KEY: ${NVIDIA_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+      CLAIMGATE_LLM_PROVIDER: ${CLAIMGATE_LLM_PROVIDER:-}
+      CLAIMGATE_LLM_MODEL: ${CLAIMGATE_LLM_MODEL:-}
+      CLAIMGATE_FAST_TRACK_LIMIT: ${CLAIMGATE_FAST_TRACK_LIMIT:-25000}
+    restart: unless-stopped

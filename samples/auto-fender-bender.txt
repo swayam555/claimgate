@@ -1,0 +1,47 @@
+FIRST NOTICE OF LOSS - AUTOMOBILE                                  REPORTED: 2026-10-04
+
+CARRIER: Lakeshore Mutual Insurance Co.
+POLICY NUMBER: LMI-AU-2026-448210
+POLICY PERIOD: 2026-01-15 TO 2027-01-14
+
+INSURED
+NAME OF INSURED: Priya Raman
+PHONE: (312) 555-0181
+EMAIL: priya.raman@example.com
+
+LOSS
+LINE OF BUSINESS: Auto
+DATE OF LOSS: 2026-10-03
+TIME OF LOSS: 8:10 AM
+LOCATION OF LOSS: Parking lot, 2200 N Clybourn Ave, Chicago, IL 60614
+POLICE OR FIRE DEPARTMENT CONTACTED: None
+REPORT NUMBER: N/A
+
+DESCRIPTION OF LOSS:
+While reversing out of a parking space at low speed, the insured's vehicle backed into a
+parked delivery van. The rear bumper and tailgate of the insured vehicle were dented and the
+van's front bumper was scratched. Nobody was in the van. No one was hurt.
+
+INSURED VEHICLE
+YEAR: 2021
+MAKE: Subaru
+MODEL: Outback
+PLATE NUMBER: IL CX 44120
+V.I.N.: 4S4BTANC5M3152280
+DAMAGE: Rear bumper and tailgate dented
+ESTIMATED DAMAGE: $2,940.00
+
+OTHER VEHICLE / PROPERTY
+OWNER: Swift Parcel LLC
+DESCRIPTION: 2023 Ford Transit van, plate IL 88 1932
+DAMAGE: Front bumper scratched
+ESTIMATED DAMAGE: $910.00
+
+INJURED
+NAME: None
+INJURY: None
+
+WITNESSES
+NAME: Martin Cole    PHONE: (312) 555-0144
+
+TOTAL ESTIMATE OF LOSS: $3,850.00

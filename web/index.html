@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Claimgate</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f3d3e'/><path d='M9 9h14v4H13v6h10v4H9z' fill='%23e9c46a'/></svg>" />
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <aside class="side" id="side">
+      <a class="brand" href="#/"><span class="mark">C</span>Claimgate</a>
+      <nav>
+        <div class="nav-h">Work</div>
+        <a href="#/" data-nav="overview"><span>Overview</span><b id="n-all">0</b></a>
+        <a href="#/intake" data-nav="intake"><span>New claim</span></a>
+        <div class="nav-h">Queues</div>
+        <a href="#/queue/FAST_TRACK" data-nav="FAST_TRACK"><i class="q q-FAST_TRACK"></i><span>Fast track</span><b id="n-FAST_TRACK">0</b></a>
+        <a href="#/queue/MANUAL_REVIEW" data-nav="MANUAL_REVIEW"><i class="q q-MANUAL_REVIEW"></i><span>Manual review</span><b id="n-MANUAL_REVIEW">0</b></a>
+        <a href="#/queue/INVESTIGATION" data-nav="INVESTIGATION"><i class="q q-INVESTIGATION"></i><span>Investigation</span><b id="n-INVESTIGATION">0</b></a>
+        <a href="#/queue/SPECIALIST" data-nav="SPECIALIST"><i class="q q-SPECIALIST"></i><span>Specialist</span><b id="n-SPECIALIST">0</b></a>
+      </nav>
+      <div class="side-foot" id="engine"></div>
+    </aside>
+
+    <div class="main">
+      <header class="top">
+        <button class="icon-btn menu" id="menuBtn" aria-label="Menu">☰</button>
+        <h1 id="title">Overview</h1>
+        <span class="grow"></span>
+        <a class="btn primary" href="#/intake" id="newBtn">New claim</a>
+      </header>
+      <div id="view" class="view"></div>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay" hidden>
+    <div class="drawer" role="dialog" aria-modal="true" aria-labelledby="dTitle">
+      <div class="drawer-h">
+        <div><div class="muted small" id="dSub"></div><h2 id="dTitle"></h2></div>
+        <span class="grow"></span>
+        <button class="icon-btn" id="dClose" aria-label="Close">✕</button>
+      </div>
+      <div class="drawer-b" id="dBody"></div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

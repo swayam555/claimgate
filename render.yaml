@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: claimgate
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: NVIDIA_API_KEY
+        sync: false
+      - key: CLAIMGATE_TRUST_PROXY
+        value: "1"

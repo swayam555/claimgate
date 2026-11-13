@@ -1,0 +1,36 @@
+FIRST NOTICE OF LOSS - AUTOMOBILE                                  REPORTED: 2026-07-12
+
+CARRIER: Lakeshore Mutual Insurance Co.
+POLICY NUMBER: LMI-AU-2026-552901
+POLICY PERIOD: 2026-03-01 TO 2027-02-28
+
+INSURED
+NAME OF INSURED: Grace Lindqvist
+PHONE: (206) 555-0137
+
+LOSS
+LINE OF BUSINESS: Auto
+DATE OF LOSS: 2026-07-11
+TIME OF LOSS: 11:30 PM
+LOCATION OF LOSS: I-5 northbound near exit 169, Seattle, WA
+POLICE OR FIRE DEPARTMENT CONTACTED: Washington State Patrol
+REPORT NUMBER: WSP-26-0711-482
+
+DESCRIPTION OF LOSS:
+A tyre blew out at highway speed and the insured vehicle left the roadway and rolled into the
+median. The vehicle is a total loss. The insured was wearing a seatbelt and walked away without
+injury. No other vehicles were involved.
+
+INSURED VEHICLE
+YEAR: 2024
+MAKE: Tesla
+MODEL: Model Y Long Range
+PLATE NUMBER: WA CHN 7712
+V.I.N.: 7SAYGDEE5RF004512
+DAMAGE: Roof crushed, all panels, total loss
+ESTIMATED DAMAGE: $46,800.00
+
+INJURED
+NAME: Grace Lindqvist    ROLE: Insured Driver    INJURY: None
+
+TOTAL ESTIMATE OF LOSS: $46,800.00

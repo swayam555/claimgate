@@ -1,0 +1,47 @@
+FIRST NOTICE OF LOSS - AUTOMOBILE                                  REPORTED: 2026-09-21
+
+CARRIER: Lakeshore Mutual Insurance Co.
+POLICY NUMBER: LMI-AU-2025-310977
+POLICY PERIOD: 2025-11-01 TO 2026-10-31
+
+INSURED
+NAME OF INSURED: Daniel Okafor
+PHONE: (614) 555-0110
+
+LOSS
+LINE OF BUSINESS: Auto
+DATE OF LOSS: 2026-09-20
+TIME OF LOSS: 5:42 PM
+LOCATION OF LOSS: Intersection of High St and E 5th Ave, Columbus, OH 43201
+POLICE OR FIRE DEPARTMENT CONTACTED: Columbus Division of Police
+REPORT NUMBER: CPD-26-118804
+
+DESCRIPTION OF LOSS:
+The insured was proceeding through the intersection on a green light when a pickup truck
+travelling east on 5th Ave failed to stop and struck the driver side of the insured vehicle.
+The insured complained of shoulder and neck pain and was taken by ambulance to Riverside
+Methodist Hospital. The other driver had a cut to the forehead and was treated at the scene.
+
+INSURED VEHICLE
+YEAR: 2020
+MAKE: Toyota
+MODEL: Camry SE
+PLATE NUMBER: OH JKP 2291
+V.I.N.: 4T1G11AK6LU901234
+DAMAGE: Driver doors, B-pillar and side airbags deployed
+ESTIMATED DAMAGE: $14,200.00
+
+OTHER VEHICLE / PROPERTY
+OWNER: Kyle Brandt
+DESCRIPTION: 2017 Chevrolet Silverado, plate OH HTR 5530
+DAMAGE: Front end
+ESTIMATED DAMAGE: $6,300.00
+
+INJURED
+NAME: Daniel Okafor    ROLE: Insured Driver    INJURY: Shoulder and neck pain, transported to hospital
+NAME: Kyle Brandt      ROLE: Third Party       INJURY: Laceration to forehead, treated at scene
+
+WITNESSES
+NAME: Ana Ruiz    PHONE: (614) 555-0175
+
+TOTAL ESTIMATE OF LOSS: $20,500.00
